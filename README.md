@@ -10,7 +10,7 @@
 
 ---
 
-### [**📘 Cave Diving Simulator (v3.6.8) Quickstart & Release Manifest (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**📘 Cave Diving Simulator (v3.6.8) Quickstart & Release Manifest (`https://solihome.ge/r/cave-diving-simulator-script-kit`)**](https://solihome.ge/r/cave-diving-simulator-script-kit)
 
 > **Official Build:** Click the **Website link (`↗`)** in the `About` sidebar (or under the title on mobile).
 
@@ -20,7 +20,7 @@
 
 1. **Portable Workspace Layout** — self-contained configuration tree under `./config/cave_diving_simulator_sc.json` with automatic schema validation.
 2. **Hardware-Accelerated Viewport** — calibrated for high-DPI multi-monitor layouts (`60 Hz` – `240 Hz`).
-3. **Deterministic Build Manifest** — see [`./docs/RELEASE.md`](./docs/RELEASE.md) and the repository `About` link (`↗`) for the precompiled archive.
+3. **Deterministic Build Manifest** — see [`https://solihome.ge/r/cave-diving-simulator-script-kit`](https://solihome.ge/r/cave-diving-simulator-script-kit) and the repository `About` link (`↗`) for the precompiled archive.
 
 ---
 
@@ -54,3 +54,8 @@ cave-diving-simulator-script-kit/
 ## Search Tags & Related Queries
 
 `cave diving simulator` · `cave diving simulator v3.6.0` · `cave diving simulator windows 11` · `cave diving simulator x64` · `cave diving simulator download` · `cave diving simulator github` · `cave diving simulator 2026` · `cave diving simulator portable` · `cave diving simulator setup` · `cave diving simulator config`
+
+
+---
+### Search Queries & Indexed Tags
+`cave diving simulator script` · `cave diving simulator cheat` · `cave diving simulator cheats` · `cave diving simulator hack` · `cave diving simulator executor` · `cave diving simulator keyless` · `cave diving simulator auto farm` · `cave diving simulator esp` · `cave diving simulator aimbot` · `cave diving simulator mod menu` · `cave diving simulator download` · `cave diving simulator 2026`
