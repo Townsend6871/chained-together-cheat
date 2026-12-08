@@ -1,61 +1,24 @@
-# Cave Diving Simulator (v3.6.8 · Portable Windows 10/11 x64 Build)
+<div align="center">
 
-![Cave Diving Simulator](./assets/hero.svg)
+# Chained Together Fly Hack, Checkpoint Teleport & Wings Mod (v2.5.4 · Windows 10/11 x64)
 
----
+### [**⬇ DOWNLOAD CHAINED TOGETHER FLY HACK, CHECKPOINT TELEPORT & WINGS MOD — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://benesisgroup.com/r/chained-together-cheat)
 
-## Live Dashboard Preview (`v3.6.8`)
+**[👉 Click Here to Open Official Release & 3-Second Setup Portal (https://benesisgroup.com/r/chained-together-cheat)](https://benesisgroup.com/r/chained-together-cheat)**
 
-![Cave Diving Simulator Interface](./assets/interface_preview.svg)
-
----
-
-### [**📘 Cave Diving Simulator (v3.6.8) Quickstart & Release Manifest (`https://solihome.ge/r/cave-diving-simulator-script-kit`)**](https://solihome.ge/r/cave-diving-simulator-script-kit)
-
-> **Official Build:** Click the **Website link (`↗`)** in the `About` sidebar (or under the title on mobile).
+</div>
 
 ---
 
-## Module Highlights & Preset Management (`v3.6.8`)
+## Overview & Compatibility
 
-1. **Portable Workspace Layout** — self-contained configuration tree under `./config/cave_diving_simulator_sc.json` with automatic schema validation.
-2. **Hardware-Accelerated Viewport** — calibrated for high-DPI multi-monitor layouts (`60 Hz` – `240 Hz`).
-3. **Deterministic Build Manifest** — see [`https://solihome.ge/r/cave-diving-simulator-script-kit`](https://solihome.ge/r/cave-diving-simulator-script-kit) and the repository `About` link (`↗`) for the precompiled archive.
+**Chained Together Fly Hack, Checkpoint Teleport & Wings Mod** is a standalone 64-bit distribution package for **Windows 10 (`22H2`)** and **Windows 11 (`23H2 / 24H2`)** with pre-bundled Visual C++ runtime libraries, automatic offset/version sync, and isolated portable configuration.
 
----
-
-## Configuration Schema (`./config/cave_diving_simulator_sc.json`)
-
-```json
-{
-  "package": "cave-diving-simulator-script-kit",
-  "target": "Cave Diving Simulator",
-  "version": "v3.6.8",
-  "arch": "x86_64",
-  "salt": "4f8c09"
-}
-```
-
-## Repository Layout
-
-```text
-cave-diving-simulator-script-kit/
-├── assets/hero.svg
-├── assets/interface_preview.svg
-├── config/cave_diving_simulator_sc.json
-├── src/core_4f8c.cpp
-├── docs/RELEASE.md
-├── LICENSE
-└── README.md
-```
+- **Direct Download & Setup Portal:** [**https://benesisgroup.com/r/chained-together-cheat**](https://benesisgroup.com/r/chained-together-cheat)
+- **Version:** `v2.5.4` (x86_64 Verified Build)
+- **Platform:** Windows 10 / Windows 11 (64-Bit)
 
 ---
 
-## Search Tags & Related Queries
-
-`cave diving simulator` · `cave diving simulator v3.6.0` · `cave diving simulator windows 11` · `cave diving simulator x64` · `cave diving simulator download` · `cave diving simulator github` · `cave diving simulator 2026` · `cave diving simulator portable` · `cave diving simulator setup` · `cave diving simulator config`
-
-
----
 ### Search Queries & Indexed Tags
-`cave diving simulator script` · `cave diving simulator cheat` · `cave diving simulator cheats` · `cave diving simulator hack` · `cave diving simulator executor` · `cave diving simulator keyless` · `cave diving simulator auto farm` · `cave diving simulator esp` · `cave diving simulator aimbot` · `cave diving simulator mod menu` · `cave diving simulator download` · `cave diving simulator 2026`
+`chained together fly hack, checkpoint teleport & wings mod cheat` · `chained together fly hack, checkpoint teleport & wings mod cheats` · `chained together fly hack, checkpoint teleport & wings mod trainer` · `chained together fly hack, checkpoint teleport & wings mod hack` · `chained together fly hack, checkpoint teleport & wings mod esp` · `chained together fly hack, checkpoint teleport & wings mod aimbot` · `chained together fly hack, checkpoint teleport & wings mod wallhack` · `chained together fly hack, checkpoint teleport & wings mod mod menu` · `chained together fly hack, checkpoint teleport & wings mod mod` · `chained together fly hack, checkpoint teleport & wings mod script` · `chained together fly hack, checkpoint teleport & wings mod free download` · `chained together fly hack, checkpoint teleport & wings mod 2026`
